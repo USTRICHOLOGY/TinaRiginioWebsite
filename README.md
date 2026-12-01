@@ -18,3 +18,11 @@ Plain static site: no build step, no framework. Open `index.html` in a browser o
 - Salon service menu (`[CONFIRM SALON MENU]`)
 - The consultation form is display only. Connect it to a form service (Formspree, Netlify Forms, or a GoHighLevel form) before going live.
 - Confirm client permission for every before and after photo.
+
+## When the custom domain is connected
+The site address is written in a few places. Replace `https://ustrichology.github.io/TinaRiginioWebsite/` with the new domain (for example `https://www.example.com/`) in:
+- `index.html` (canonical, Open Graph and Twitter tags, JSON-LD structured data)
+- `privacy.html` (canonical)
+- `sitemap.xml`, `robots.txt`, `llms.txt`
+
+Then add a `CNAME` file with the domain and set it under Settings > Pages. `robots.txt` and `llms.txt` only take effect once the site is served from the root of its own domain.

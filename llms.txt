@@ -1,0 +1,27 @@
+# Tina Riginio, Clinical Trichologist at Bella Luna Salon
+
+> Tina Riginio is a Certified Clinical Trichologist with nearly 30 years in cosmetology and more than 5 years in trichology. She cares for thinning hair, shedding and scalp conditions for women and men at Bella Luna Salon in Roslyn, New York, and offers in-salon low-level laser hair therapy.
+
+## Contact
+- Location: Bella Luna Salon, 1524 Old Northern Blvd, Roslyn, NY 11576
+- Phone: (516) 801-3730
+- Email: bellalunagrowth@gmail.com
+- Instagram: https://www.instagram.com/bellalunasalon1
+- Facebook: https://www.facebook.com/bellalunasalon1
+
+## Credentials
+- Certified Clinical Trichologist
+- USTI Certified Trichologist
+- USTI Certified Hair Loss Practitioner
+- AMCA Certified (American Medical Certification Association)
+
+## Services
+- Scalp and hair analysis: a magnified look at the scalp and strands to find the real cause before anything is recommended
+- Thinning hair and shedding: widening parts, receding hairlines, postpartum and stress shedding
+- Scalp conditions: flaking, itching, oiliness, dryness, buildup and sensitivity, with a doctor referral when medical care is needed
+- Laser hair therapy: full-scalp, low-level laser sessions in the salon
+- Salon services: cut, color and styling
+
+## Pages
+- [Home](https://ustrichology.github.io/TinaRiginioWebsite/): about Tina, before and after results, services, laser therapy and booking
+- [Privacy policy](https://ustrichology.github.io/TinaRiginioWebsite/privacy.html)
