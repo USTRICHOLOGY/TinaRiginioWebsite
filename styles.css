@@ -98,3 +98,61 @@ h2 { font-size: clamp(32px, 4vw, 60px) !important; }
 @media (max-width: 600px) { .svc-row-desc { padding-left: 0 !important; } }
 @media (max-width: 760px) { .band-wash { background: rgba(244,248,250,0.86) !important; } }
 @media (min-width: 761px) { .band-img { left: auto !important; width: 66% !important; object-position: 60% 30% !important; -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 38%); mask-image: linear-gradient(90deg, transparent 0%, #000 38%); } .band-wash { display: none; } }
+
+/* ---------- Phone optimization ---------- */
+.hint-touch, .m-bar { display: none; }
+@media (hover: none) { .hint-desk { display: none; } .hint-touch { display: inline; } }
+@media (max-width: 760px) {
+  /* Header: logo and one compact button on a single row (Instagram and Facebook live in the contact section) */
+  .hero-header { flex-wrap: nowrap !important; padding: 14px 20px !important; }
+  .hero-header svg { width: 26px; height: 26px; }
+  .hero-header > div:first-child { gap: 8px !important; flex: 0 1 auto; min-width: 0; }
+  .hero-header span[style*="font-size: 26px"] { font-size: 20px !important; white-space: nowrap; }
+  .hero-links { flex-wrap: nowrap !important; flex: 0 0 auto; }
+  .hero-links a.chip { display: none; }
+  .hero-links a[href="#book"] { padding: 11px 15px !important; font-size: 13px; white-space: nowrap; }
+  /* Hero: shorter photo, tighter copy, buttons side by side */
+  .hero-photo { height: 300px; }
+  section[style*="min-height: 860px"] { min-height: 0 !important; }
+  .hero-body { padding: 4px 20px 48px !important; }
+  .tr-heroText { gap: 18px !important; }
+  .tr-heroText > span:first-child { font-size: 11px !important; letter-spacing: 0.08em !important; }
+  .tr-heroText p { font-size: 16px !important; line-height: 1.6 !important; }
+  .tr-heroText > div { gap: 10px !important; flex-wrap: nowrap !important; }
+  .tr-heroText > div a { padding: 15px 20px !important; font-size: 15px !important; white-space: nowrap; }
+  .tr-heroText > div a:first-child { flex: 1 1 auto; text-align: center; }
+  /* Stats: 2 by 2 */
+  .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; padding: 20px !important; gap: 14px 16px !important; font-size: 13px !important; }
+  .stats-grid span[style*="font-size: 28px"] { font-size: 24px !important; }
+  /* Section spacing */
+  div[style*="padding: 128px 24px"], div[style*="padding: 120px 24px"] { padding: 72px 20px !important; }
+  div[style*="gap: 64px"] { gap: 40px !important; }
+  div[style*="gap: 56px"] { gap: 32px !important; }
+  /* Before and after: two per row */
+  .ba-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; }
+  .ba-tag { top: 8px; font-size: 9px; padding: 5px 8px; }
+  .ba-tag-after { left: 8px; } .ba-tag-before { right: 8px; }
+  /* Photos: less height on a phone */
+  .m-wide { aspect-ratio: 4 / 3 !important; max-width: none !important; }
+  .room-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; }
+  .room-grid figcaption { font-size: 11px !important; }
+  /* Contact links and form: bigger tap targets */
+  .contact-list { gap: 0 !important; }
+  .contact-list > span { display: flex; align-items: center; min-height: 48px; border-bottom: 1px solid #1E1E24; }
+  .contact-list > span > span { flex: 0 0 80px; }
+  .contact-list a { padding: 10px 0; }
+  form input { font-size: 20px !important; }
+  .form-submit { align-self: stretch !important; }
+  footer a { display: inline-block; padding: 8px 0; }
+  /* Sticky call and book bar */
+  .m-bar { display: flex; position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 50; gap: 8px;
+    padding: 8px; border-radius: 999px; background: rgba(11,11,13,0.92); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 12px 30px -10px rgba(0,0,0,0.5); transform: translateY(160%); transition: transform .35s cubic-bezier(.2,.7,.2,1); }
+  .m-bar.is-on { transform: none; }
+  .m-bar a { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; border-radius: 999px; text-decoration: none;
+    font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 15px; }
+  .m-bar-call { flex: 0 0 auto; padding: 0 20px; color: #FFFFFF; border: 1px solid #3A3A42; }
+  .m-bar-book { flex: 1 1 auto; background: #A9D9F2; color: #0B0B0D !important; }
+  footer { padding-bottom: 88px; }
+}
+@media (max-width: 374px) { .xs-hide { display: none; } .tr-heroText > div a { padding: 14px 16px !important; font-size: 14px !important; } }
